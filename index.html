@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jahanara Akther | Healthcare Administration Research</title>
+<meta name="description" content="Jahanara Akther is a healthcare administration researcher and practitioner working on home care operations, health information systems governance, capacity planning, and Lean Six Sigma workflow redesign.">
+<style>
+  :root {
+    --bg: #fbfaf7; --surface: #ffffff; --ink: #1c2530; --muted: #5a6675;
+    --line: #e3dfd6; --accent: #0f6b62; --accent-soft: #e2f1ee;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #12171c; --surface: #1a2128; --ink: #e8ecef; --muted: #9aa6b2;
+            --line: #2b343d; --accent: #5cc4b6; --accent-soft: #17302d; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+         font-size: 17px; line-height: 1.65; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header.site { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--line); z-index: 5; }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
+  .brand { font-family: var(--serif); font-size: 20px; font-weight: 700; color: var(--ink); text-decoration: none; }
+  nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--accent); }
+  .hero { padding: 84px 0 64px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 0 0 14px; }
+  h1 { font-family: var(--serif); font-size: clamp(38px, 6vw, 60px); line-height: 1.1; margin: 0 0 22px; font-weight: 700; letter-spacing: -.01em; }
+  .lede { font-size: 20px; max-width: 46em; color: var(--ink); margin: 0 0 30px; }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 11px 20px; border-radius: 6px; font-weight: 600; font-size: 15px; text-decoration: none; border: 1px solid var(--accent); }
+  .btn.primary { background: var(--accent); color: var(--bg); }
+  .btn.ghost { color: var(--accent); }
+  .btn:hover { opacity: .88; }
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-family: var(--serif); font-size: 30px; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 32px; max-width: 44em; }
+  .focus { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px 40px; }
+  .focus h3 { font-size: 17px; margin: 0 0 6px; }
+  .focus p { margin: 0; color: var(--muted); font-size: 16px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 22px; display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .card h3 { font-size: 17px; margin: 0 0 8px; color: var(--ink); }
+  .card p { margin: 0 0 16px; color: var(--muted); font-size: 15.5px; flex: 1; }
+  .card .repo { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 13px; color: var(--accent); word-break: break-all; }
+  .tag { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 999px; margin-bottom: 12px; align-self: flex-start; }
+  ol.pubs { list-style: none; padding: 0; margin: 0; }
+  ol.pubs li { display: grid; grid-template-columns: 64px 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); }
+  ol.pubs li:first-child { border-top: 0; padding-top: 0; }
+  .year { font-family: var(--serif); font-size: 20px; color: var(--accent); }
+  .pubs .title { font-weight: 600; }
+  .pubs .venue { color: var(--muted); font-size: 15.5px; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+  ul.plain { list-style: none; padding: 0; margin: 0; }
+  ul.plain li { padding: 12px 0; border-top: 1px solid var(--line); }
+  ul.plain li:first-child { border-top: 0; padding-top: 0; }
+  ul.plain .where { color: var(--muted); font-size: 15.5px; display: block; }
+  blockquote { margin: 0; padding: 22px 26px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; }
+  blockquote p { margin: 0 0 8px; font-family: var(--serif); font-size: 21px; line-height: 1.4; }
+  blockquote footer { color: var(--muted); font-size: 15.5px; }
+  footer.site { padding: 36px 0 56px; color: var(--muted); font-size: 14.5px; }
+  footer.site .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  @media (max-width: 560px) { .hero { padding: 56px 0 44px; } section { padding: 48px 0; } ol.pubs li { grid-template-columns: 1fr; gap: 2px; } }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">Jahanara Akther</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#tools">Tools</a>
+      <a href="#publications">Publications</a>
+      <a href="#background">Background</a>
+      <a href="https://github.com/jahanaraakhter">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Healthcare administration &middot; Health services management</p>
+      <h1>Making home care administration accurate, accountable, and sustainable.</h1>
+      <p class="lede">I am a healthcare administration researcher and practitioner. My work applies health information systems governance, demand-driven capacity planning, and Lean Six Sigma workflow redesign to the administrative, payroll, and workforce operations of home care and community health organizations.</p>
+      <div class="actions">
+        <a class="btn primary" href="#tools">Open-source tools</a>
+        <a class="btn ghost" href="https://github.com/jahanaraakhter">GitHub profile</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="research">
+    <div class="wrap">
+      <h2>Research focus</h2>
+      <p class="sub">Behind every home care visit there is a schedule, a visit record, a timesheet, and a paycheck. My research looks at how the systems that hold those records are run after they are adopted.</p>
+      <div class="focus">
+        <div><h3>Information systems governance</h3><p>How oversight of scheduling, electronic visit verification, billing, and payroll systems affects record accuracy, service coverage, and labor cost.</p></div>
+        <div><h3>Demand and capacity planning</h3><p>Linking fluctuating service demand to workforce capacity so that waiting times and unmet authorized hours can be anticipated.</p></div>
+        <div><h3>Lean Six Sigma in administration</h3><p>Using DMAIC methods to reduce defects, rework, and delay in intake, scheduling, timesheet, and payroll workflows.</p></div>
+        <div><h3>Workforce management</h3><p>Staffing efficiency, workload balance, and employee burnout in healthcare organizations, including the role of AI-supported decision-making.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <h2>Open-source tools</h2>
+      <p class="sub">Six small toolkits, ten command-line tools each, that turn these methods into something an administrator can run on ordinary CSV exports. Written in Python with no dependencies. All bundled sample data is synthetic.</p>
+      <div class="cards">
+        <a class="card" href="https://github.com/jahanaraakhter/homecare-evv-payroll-reconciliation">
+          <span class="tag">Reconciliation</span>
+          <h3>EVV and payroll reconciliation</h3>
+          <p>Reconcile schedules, electronic visit verification records, timesheets, and payroll; flag discrepancies for review and document adjustments.</p>
+          <span class="repo">homecare-evv-payroll-reconciliation</span>
+        </a>
+        <a class="card" href="https://github.com/jahanaraakhter/homecare-staffing-labor-cost-reporting">
+          <span class="tag">Reporting</span>
+          <h3>Staffing and labor-cost reporting</h3>
+          <p>Monitor visit coverage, missed visits, overtime, utilization, turnover, cost per visit, and budget variance.</p>
+          <span class="repo">homecare-staffing-labor-cost-reporting</span>
+        </a>
+        <a class="card" href="https://github.com/jahanaraakhter/hcbs-demand-capacity-planning">
+          <span class="tag">Planning</span>
+          <h3>HCBS demand and capacity planning</h3>
+          <p>Profile and forecast service demand, then translate it into staffing requirements, capacity gaps, and scenarios.</p>
+          <span class="repo">hcbs-demand-capacity-planning</span>
+        </a>
+        <a class="card" href="https://github.com/jahanaraakhter/homecare-lean-six-sigma-toolkit">
+          <span class="tag">Process improvement</span>
+          <h3>Lean Six Sigma toolkit</h3>
+          <p>Measure defect rate, sigma level, rework, yield, and cycle time, and compare a baseline with a redesigned workflow.</p>
+          <span class="repo">homecare-lean-six-sigma-toolkit</span>
+        </a>
+        <a class="card" href="https://github.com/jahanaraakhter/his-governance-scorecard">
+          <span class="tag">Governance</span>
+          <h3>Governance scorecard</h3>
+          <p>A governance maturity self-assessment with access reviews, audit-log reviews, and data-quality checks.</p>
+          <span class="repo">his-governance-scorecard</span>
+        </a>
+        <a class="card" href="https://github.com/jahanaraakhter/healthcare-workforce-analytics">
+          <span class="tag">Workforce</span>
+          <h3>Workforce analytics</h3>
+          <p>Transparent, rule-based indicators of staffing efficiency, workload balance, burnout and turnover risk, and continuity of care.</p>
+          <span class="repo">healthcare-workforce-analytics</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="wrap">
+      <h2>Publications</h2>
+      <p class="sub">Peer-reviewed journal articles.</p>
+      <ol class="pubs">
+        <li><span class="year">2026</span><div><div class="title">Impact of artificial intelligence on operational efficiency and cost reduction in U.S. healthcare organizations</div><div class="venue">American Journal of Interdisciplinary Studies</div></div></li>
+        <li><span class="year">2025</span><div><div class="title">AI-enabled workforce management: Its impact on employee burnout, staffing efficiency, and organizational performance in healthcare</div><div class="venue">Review of Applied Science and Technology</div></div></li>
+        <li><span class="year">2024</span><div><div class="title">Health information systems governance in home health agencies: A managerial framework and post-adoption oversight of scheduling and cost-control systems</div><div class="venue">American Journal of Health and Medical Sciences</div></div></li>
+        <li><span class="year">2024</span><div><div class="title">Machine learning approaches for early prediction of high-risk pregnancy in underserved U.S. populations</div><div class="venue">American Journal of Interdisciplinary Studies &middot; co-authored</div></div></li>
+        <li><span class="year">2023</span><div><div class="title">Demand variability and capacity planning in home and community-based services: A decision-analytic framework for health services managers</div><div class="venue">American Journal of Data Science and Analytics &middot; co-authored</div></div></li>
+        <li><span class="year">2022</span><div><div class="title">Lean Six Sigma implementation in home health administrative operations: A DMAIC case study of managerial workflow redesign and error reduction</div><div class="venue">International Journal of Scientific Interdisciplinary Research &middot; co-authored</div></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="press">
+    <div class="wrap">
+      <h2>In the press</h2>
+      <p class="sub">Interview on global healthcare management.</p>
+      <blockquote>
+        <p>When Healthcare Systems Struggle, Patients Pay: Jahanara Akther on Transforming Home Care Through AI and Smarter Healthcare Management</p>
+        <footer><a href="https://epaper.dailycountrytodaybd.com/nogor-edition/2026-12-06/4">The Country Today</a>, Editorial &amp; Opinion, December 6, 2026</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="background">
+    <div class="wrap">
+      <h2>Background</h2>
+      <p class="sub">Education, editorial service, and professional experience.</p>
+      <div class="two">
+        <div>
+          <ul class="plain">
+            <li><strong>M.B.A., Health Care Management track</strong><span class="where">Washington University of Science and Technology</span></li>
+            <li><strong>B.B.A.</strong><span class="where">Brooklyn College, The City University of New York</span></li>
+            <li><strong>A.A.S., Computer Information Systems</strong><span class="where">Borough of Manhattan Community College, CUNY</span></li>
+            <li><strong>B.A. (Honours), English</strong><span class="where">Islamic University, Bangladesh</span></li>
+          </ul>
+        </div>
+        <div>
+          <ul class="plain">
+            <li><strong>Associate Editor</strong><span class="where">American Journal of Health and Medical Sciences</span></li>
+            <li><strong>Payroll Assistant / Staffing Coordinator</strong><span class="where">Golden Age Home Care Inc., New York. Caregiver coordination, payroll processing, and review of work hours and employee records.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>&copy; 2026 Jahanara Akther</span>
+    <span><a href="https://github.com/jahanaraakhter">github.com/jahanaraakhter</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
