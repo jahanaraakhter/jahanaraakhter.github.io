@@ -30,6 +30,9 @@
   nav a { color: var(--muted); text-decoration: none; }
   nav a:hover { color: var(--accent); }
   .hero { padding: 84px 0 64px; border-bottom: 1px solid var(--line); }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 280px; gap: 56px; align-items: center; }
+  .portrait { width: 280px; height: 280px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 1px solid var(--line); background: #fff; display: block; }
+  @media (max-width: 820px) { .hero .wrap { grid-template-columns: 1fr; gap: 32px; } .portrait { width: 180px; height: 180px; order: -1; } }
   .eyebrow { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 0 0 14px; }
   h1 { font-family: var(--serif); font-size: clamp(38px, 6vw, 60px); line-height: 1.1; margin: 0 0 22px; font-weight: 700; letter-spacing: -.01em; }
   .lede { font-size: 20px; max-width: 46em; color: var(--ink); margin: 0 0 30px; }
@@ -88,6 +91,7 @@
 <main id="top">
   <div class="hero">
     <div class="wrap">
+      <div>
       <p class="eyebrow">Healthcare administration &middot; Health services management</p>
       <h1>Making home care administration accurate, accountable, and sustainable.</h1>
       <p class="lede">I am a healthcare administration researcher and practitioner. My work applies health information systems governance, demand-driven capacity planning, and Lean Six Sigma workflow redesign to the administrative, payroll, and workforce operations of home care and community health organizations.</p>
@@ -95,6 +99,8 @@
         <a class="btn primary" href="#tools">Open-source tools</a>
         <a class="btn ghost" href="https://github.com/jahanaraakhter">GitHub profile</a>
       </div>
+      </div>
+      <img class="portrait" src="jahanara-akther.jpg" alt="Portrait of Jahanara Akther" width="280" height="280">
     </div>
   </div>
 
